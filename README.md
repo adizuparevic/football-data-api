@@ -12,19 +12,18 @@
 | getPlayer     | GET    | Get player for entered id                                    | /api/players/:id          |
 | deletePlayer  | DELETE | Delete player for specific id                                | /api/players/:id          |
 | addValue      | POST   | Add player value for specifc id                              | /api/players/:id/addValue |
-| addFormerClub | POST   | Add former club for specific player                          | /api/                     |
-|               | POST   | ---                                                          | ----                      |
+| addFormerClub | POST   | Add former club for specific                                 |
 | retire        | POST   | Retire the player and set the active playing status to false | /api/players/retire       |
 
 # Club Controller
 
-| Function     | Method | Description                     | URL                       |
-| ------------ | ------ | ------------------------------- | ------------------------- |
-| addClub      | POST   | Created a football club         | /api/clubs/addClub        |
-| addLogo      | POST   | Upload logo for specific club   | /api/clubs/addlogo/:id    |
-| addPlayer    | POST   | Add a specific player to a club | /api/clubs/addToClub      |
-| removePlayer | POST   | Remove a player from club       | /api/clubs/removefromclub |
-|getPlayer|GET|Get infromation about club  player |/api/clubs/getplayers
+| Function     | Method | Description                       | URL                       |
+| ------------ | ------ | --------------------------------- | ------------------------- |
+| addClub      | POST   | Created a football club           | /api/clubs/addClub        |
+| addLogo      | POST   | Upload logo for specific club     | /api/clubs/addlogo/:id    |
+| addPlayer    | POST   | Add a specific player to a club   | /api/clubs/addToClub      |
+| removePlayer | POST   | Remove a player from club         | /api/clubs/removefromclub |
+| getPlayer    | GET    | Get infromation about club player | /api/clubs/getplayers     |
 
 # Leauge controller
 
